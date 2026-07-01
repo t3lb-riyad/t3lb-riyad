@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MALLEK M.RIYAD</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="app" class="app-container">
+
+    <a href="https://wa.me/213652212137" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contact via WhatsApp">
+      <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="#fff">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+    </a>
+
+    <main class="main-content" id="mainContent">
+
+      <header class="header" id="header">
+        <div class="header-inner">
+          <div class="header-brand">
+            
+            <div class="logo-container">
+              <a href="https://make-it-self.vercel.app/" target="_blank" rel="noopener noreferrer">
+                <img src="/images/Picsart_26-05-01_18-57-34-493.png" alt="Logo" class="logo-image" />
+              </a>
+            </div>
+            <span class="logo-sub">MALLEK M.RIYAD <br/>MAKE IT SELF</span>
+          </div>
+          <div class="lang-toggle" id="langToggle" role="group" aria-label="Language switcher">
+            <span class="lang-option active" data-lang="en">EN</span>
+            <span class="lang-option" data-lang="ar">AR</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="bio-section" id="bioSection">
+        <div class="bio-container">
+          <div class="bio-avatar glow-border" id="profileAvatar">
+            <img src="/images/photo_2026-06-11_12-31-31.jpg" width='200' height='200' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='100' fill='%23333'/%3E%3Ctext x='100' y='115' font-size='60' text-anchor='middle' fill='%23b601bb' font-family='Inter,sans-serif' font-weight='700'%3EMO%3C/text%3E%3C/svg%3E"
+                 alt="MALLEK M. RIYAD" class="avatar-img" />
+          </div>
+          <div class="bio-text">
+            <h1 class="bio-name" data-i18n="bioName">Mallek M.Riyad</h1>
+            <span class="bio-role" data-i18n="bioRole">AI Agents, Automation &amp; Web Developer</span>
+            <p class="bio-desc" data-i18n="bioDesc">I create AI agents, automation workflows with n8n, and modern websites that help businesses automate processes, improve productivity, and deliver exceptional digital experiences.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="segmented-control" id="segmentedControl">
+        <button class="seg-btn active" data-view="projects" data-i18n="projects">Projects</button>
+        <button class="seg-btn" data-view="services" data-i18n="services">Services</button>
+      </div>
+
+      <section class="view-section active" id="viewProjects">
+        <div class="projects-grid" id="projectsGrid">
+          
+        </div>
+      </section>
+
+      <section class="view-section" id="viewServices">
+        <div class="services-grid" id="servicesGrid">
+          
+        </div>
+      </section>
+
+      <section class="view-section" id="viewProjectDetail">
+        <div class="project-detail" id="projectDetail">
+          
+        </div>
+        
+        <div class="contact-cta glass" id="contactCta">
+          <h2 class="cta-title" data-i18n="contactMe">Contact Me</h2>
+          <p class="cta-desc" data-i18n="contactDesc">Interested in this project or have a similar idea? Let's discuss it.</p>
+          <form class="cta-form" id="contactForm">
+            <input type="text" class="form-input" data-i18n-placeholder="yourName" placeholder="Your Name" required />
+            <input type="email" class="form-input" data-i18n-placeholder="yourEmail" placeholder="Your Email" required />
+            <textarea class="form-textarea" data-i18n-placeholder="yourMessage" placeholder="Your Message" rows="4" required></textarea>
+            <button type="submit" class="btn-gradient" data-i18n="sendMessage">Send Message</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="view-section" id="viewContact">
+        <div class="contact-section">
+          <h2 class="section-header" data-i18n="getInTouch">Get In Touch</h2>
+          <div class="contact-tiles">
+            <a href="https://www.instagram.com/t3lb_riyad?igsh=MW9qM2duNm5uaGl6Zw==" target="_blank" rel="noopener noreferrer" class="contact-tile glass">
+              <div class="contact-tile-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </div>
+              <span class="contact-tile-label" data-i18n="instagram">Instagram</span>
+            </a>
+            <a href="https://tiktok.com/@t3lb_riyad" target="_blank" rel="noopener noreferrer" class="contact-tile glass">
+              <div class="contact-tile-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+                </svg>
+              </div>
+              <span class="contact-tile-label" data-i18n="tiktok">TikTok</span>
+            </a>
+            <a href="https://www.facebook.com/share/1D8MvmgeNu/" target="_blank" rel="noopener noreferrer" class="contact-tile glass">
+              <div class="contact-tile-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                </svg>
+              </div>
+              <span class="contact-tile-label" data-i18n="facebook">Facebook</span>
+            </a>
+            <a href="https://t.me/t3lb_riyad" target="_blank" rel="noopener noreferrer" class="contact-tile glass">
+              <div class="contact-tile-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 2 11 13 9 9 2 16 4 18 9 13 11 17 22 2"/>
+                </svg>
+              </div>
+              <span class="contact-tile-label" data-i18n="telegram">Telegram</span>
+            </a>
+            <a href="https://github.com/t3lb-riyad" target="_blank" rel="noopener noreferrer" class="contact-tile glass">
+              <div class="contact-tile-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+              </div>
+              <span class="contact-tile-label" data-i18n="github">GitHub</span>
+            </a>
+            <a href="https://wa.me/213652212137" target="_blank" rel="noopener noreferrer" class="contact-tile glass">
+              <div class="contact-tile-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+              </div>
+              <span class="contact-tile-label" data-i18n="whatsapp">WhatsApp</span>
+            </a>
+            <a href="https://www.linkedin.com/in/riyad-mallek-165aa63a7?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="contact-tile glass">
+              <div class="contact-tile-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect x="2" y="9" width="4" height="12"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </div>
+              <span class="contact-tile-label" data-i18n="linkedin">LinkedIn</span>
+            </a>
+            <a href="mailto:makeitselfmits@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-tile glass">
+              <div class="contact-tile-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <span class="contact-tile-label" data-i18n="email">Email</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div class="modal-overlay" id="termsModal">
+        <div class="modal-content glass">
+          <button class="modal-x-close" id="modalXClose" aria-label="Close">&times;</button>
+          <h2 class="modal-title" data-i18n="termsTitle">Terms &amp; Conditions</h2>
+          <div class="modal-body">
+            <ul class="terms-list">
+              <li data-i18n-html="terms1"><strong>15% Advance Payment:</strong> A non-refundable deposit of 50% of the total project cost is required before work begins.</li>
+              <li data-i18n-html="terms2"><strong>Project Timeline:</strong> Estimated delivery dates are provided upfront. Delays caused by client feedback or scope changes may extend the timeline.</li>
+              <li data-i18n-html="terms3"><strong>Free Support Period:</strong> Two weeks of free bug-fixing and minor adjustments are included post-launch.</li>
+              <li data-i18n-html="terms4"><strong>Scope of Work:</strong> Any features beyond the agreed scope will be quoted and billed separately.</li>
+              <li data-i18n-html="terms5"><strong>Intellectual Property:</strong> Full ownership of the final code is transferred only after full payment is received.</li>
+              <li data-i18n-html="terms6"><strong>Confidentiality:</strong> All project details, code, and data are treated as strictly confidential.</li>
+              <li data-i18n-html="terms7"><strong>Revisions:</strong> Up to three rounds of revisions are included. Additional revisions are billed at an hourly rate.</li>
+              <li data-i18n-html="terms8"><strong>Hosting &amp; Maintenance:</strong> Hosting fees and ongoing maintenance are not included unless separately agreed.</li>
+            </ul>
+          </div>
+          <button class="btn-gradient modal-close-btn" id="termsCloseBtn" data-i18n="iUnderstand">I Understand</button>
+        </div>
+      </div>
+
+      <nav class="floating-bottom-nav" id="floatingBottomNav">
+        <a href="#" class="floating-nav-item active" data-view="projects">
+          <span class="nav-item-icon">
+            <svg viewBox="0 0 640 640" width="20" height="20">
+              <path fill="currentColor" d="M512 512L128 512C92.7 512 64 483.3 64 448L64 272L576 272L576 448C576 483.3 547.3 512 512 512zM576 224L64 224L64 160C64 124.7 92.7 96 128 96L266.7 96C280.5 96 294 100.5 305.1 108.8L343.5 137.6C349 141.8 355.8 144 362.7 144L512 144C547.3 144 576 172.7 576 208L576 224z"/>
+            </svg>
+          </span>
+          <span class="nav-item-label" data-i18n="projects">Projects</span>
+        </a>
+        <a href="#" class="floating-nav-item" data-view="services">
+          <span class="nav-item-icon">
+            <svg viewBox="0 0 640 640" width="20" height="20">
+              <path fill="currentColor" d="M256.5 72C322.8 72 376.5 125.7 376.5 192C376.5 258.3 322.8 312 256.5 312C190.2 312 136.5 258.3 136.5 192C136.5 125.7 190.2 72 256.5 72zM226.7 368L286.1 368L287.6 368C274.7 394.8 279.8 426.2 299.1 447.5C278.9 469.8 274.3 503.3 289.7 530.9L312.2 571.3C313.1 572.9 314.1 574.5 315.1 576L78.1 576C61.7 576 48.4 562.7 48.4 546.3C48.4 447.8 128.2 368 226.7 368zM432.6 311.6C432.6 298.3 443.3 287.6 456.6 287.6L504.6 287.6C517.9 287.6 528.6 298.3 528.6 311.6L528.6 317.7C528.6 336.6 552.7 350.5 569.1 341.1L574.1 338.2C585.7 331.5 600.6 335.6 607.1 347.3L629.5 387.5C635.7 398.7 632.1 412.7 621.3 419.5L616.6 422.4C600.4 432.5 600.4 462.3 616.6 472.5L621.2 475.4C632 482.2 635.7 496.2 629.5 507.4L607 547.8C600.5 559.5 585.6 563.7 574 556.9L569.1 554C552.7 544.5 528.6 558.5 528.6 577.4L528.6 583.5C528.6 596.8 517.9 607.5 504.6 607.5L456.6 607.5C443.3 607.5 432.6 596.8 432.6 583.5L432.6 577.6C432.6 558.6 408.4 544.6 391.9 554.1L387.1 556.9C375.5 563.6 360.7 559.5 354.1 547.8L331.5 507.4C325.3 496.2 328.9 482.1 339.8 475.3L344.2 472.6C360.5 462.5 360.5 432.5 344.2 422.4L339.7 419.6C328.8 412.8 325.2 398.7 331.4 387.5L353.9 347.2C360.4 335.5 375.3 331.4 386.8 338.1L391.6 340.9C408.1 350.4 432.3 336.4 432.3 317.4L432.3 311.5zM532.5 447.8C532.5 419.1 509.2 395.8 480.5 395.8C451.8 395.8 428.5 419.1 428.5 447.8C428.5 476.5 451.8 499.8 480.5 499.8C509.2 499.8 532.5 476.5 532.5 447.8z"/>
+            </svg>
+          </span>
+          <span class="nav-item-label" data-i18n="services">Services</span>
+        </a>
+        <a href="#" class="floating-nav-item" data-view="contact">
+          <span class="nav-item-icon">
+            <svg viewBox="0 0 640 640" width="20" height="20">
+              <path fill="currentColor" d="M320 128C214 128 128 214 128 320C128 426 214 512 320 512C337.7 512 352 526.3 352 544C352 561.7 337.7 576 320 576C178.6 576 64 461.4 64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320L576 352C576 405 533 448 480 448C450.7 448 424.4 434.8 406.8 414.1C384 435.1 353.5 448 320 448C249.3 448 192 390.7 192 320C192 249.3 249.3 192 320 192C347.9 192 373.7 200.9 394.7 216.1C400.4 211.1 407.8 208 416 208C433.7 208 448 222.3 448 240L448 352C448 369.7 462.3 384 480 384C497.7 384 512 369.7 512 352L512 320C512 214 426 128 320 128zM384 320C384 284.7 355.3 256 320 256C284.7 256 256 284.7 256 320C256 355.3 284.7 384 320 384C355.3 384 384 355.3 384 320z"/>
+            </svg>
+          </span>
+          <span class="nav-item-label" data-i18n="navContact">Contact</span>
+        </a>
+        <a href="#" class="floating-nav-item" data-view="terms">
+          <span class="nav-item-icon">
+            <svg viewBox="0 0 640 640" width="20" height="20">
+              <path fill="currentColor" d="M128 128C128 92.7 156.7 64 192 64L341.5 64C358.5 64 374.8 70.7 386.8 82.7L493.3 189.3C505.3 201.3 512 217.6 512 234.6L512 512C512 547.3 483.3 576 448 576L192 576C156.7 576 128 547.3 128 512L128 128zM336 122.5L336 216C336 229.3 346.7 240 360 240L453.5 240L336 122.5zM216 128C202.7 128 192 138.7 192 152C192 165.3 202.7 176 216 176L264 176C277.3 176 288 165.3 288 152C288 138.7 277.3 128 264 128L216 128zM216 224C202.7 224 192 234.7 192 248C192 261.3 202.7 272 216 272L264 272C277.3 272 288 261.3 288 248C288 234.7 277.3 224 264 224L216 224zM286.3 384C275 384 264.4 389.1 257.4 397.9L197.3 473C189 483.3 190.7 498.5 201 506.7C211.3 514.9 226.5 513.3 234.7 502.9L281.8 444.1L297 494.8C300 505 309.4 511.9 320 511.9L424 511.9C437.3 511.9 448 501.2 448 487.9C448 474.6 437.3 463.9 424 463.9L337.9 463.9L321.8 410.3C317.1 394.6 302.7 383.9 286.3 383.9z"/>
+            </svg>
+          </span>
+          <span class="nav-item-label" data-i18n="navTerms">Terms</span>
+        </a>
+      </nav>
+
+    </main>
+
+    <div class="admin-dashboard" id="adminDashboard">
+      <div class="dashboard-header">
+        <h2 class="dashboard-title">Admin Dashboard</h2>
+        <button class="dashboard-close" id="dashboardClose" aria-label="Close dashboard">&times;</button>
+      </div>
+
+      <div class="dashboard-tabs">
+        <button class="dashboard-tab active" data-dtab="projects">Projects</button>
+        <button class="dashboard-tab" data-dtab="services">Services</button>
+      </div>
+
+      <div class="dashboard-content">
+        
+        <div class="dashboard-panel active" id="dpanelProjects">
+          <div class="dashboard-projects" id="dashboardProjects">
+            
+          </div>
+        </div>
+        
+        <div class="dashboard-panel" id="dpanelServices">
+          <div class="dashboard-services" id="dashboardServices">
+            
+          </div>
+        </div>
+      </div>
+
+      <button class="fab" id="fabAdd" aria-label="Add">+</button>
+
+      <div class="fab-form-overlay" id="projectFormOverlay">
+        <div class="fab-form glass">
+          <button class="fab-form-close" id="projectFormClose">&times;</button>
+          <h3 class="fab-form-title" id="projectFormTitle">Add New Project</h3>
+          <form id="projectForm">
+            <input type="hidden" name="editId" id="projectEditId" />
+            <input type="text" class="form-input" name="title" placeholder="Project Title" required />
+            <textarea class="form-textarea" name="description" placeholder="Project Description" rows="3" required></textarea>
+            <input type="url" class="form-input" name="url" placeholder="Live URL" required />
+            <label class="form-label">Features (one per line)</label>
+            <textarea class="form-textarea" name="features" placeholder="Online appointment booking with calendar integration&#10;Doctor profile management with specialties&#10;Patient registration and portal access" rows="4"></textarea>
+            <label class="form-label">Screenshots (multiple)</label>
+            <input type="file" class="form-input" name="screenshots" accept="image/*" multiple />
+            <label class="form-label">Technologies</label>
+            <div class="tag-checkboxes" id="ptagCheckboxes">
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="HTML" /> HTML</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="CSS" /> CSS</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="JavaScript" /> JavaScript</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="TypeScript" /> TypeScript</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="React" /> React</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="Next.js" /> Next.js</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="Node.js" /> Node.js</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="Flutter" /> Flutter</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="Dart" /> Dart</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="PHP" /> PHP</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="Laravel" /> Laravel</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="Python" /> Python</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="Supabase" /> Supabase</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="SQL" /> SQL</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="Firebase" /> Firebase</label>
+              <label class="tag-checkbox"><input type="checkbox" name="tags" value="Tailwind" /> Tailwind</label>
+            </div>
+            <button type="submit" class="btn-gradient">Save Project</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="fab-form-overlay" id="serviceFormOverlay">
+        <div class="fab-form glass">
+          <button class="fab-form-close" id="serviceFormClose">&times;</button>
+          <h3 class="fab-form-title" id="serviceFormTitle">Add New Service</h3>
+          <form id="serviceForm">
+            <input type="hidden" name="editId" id="serviceEditId" />
+            <input type="text" class="form-input" name="serviceTitle" placeholder="Service Title" required />
+            <textarea class="form-textarea" name="serviceDesc" placeholder="Service Description" rows="3" required></textarea>
+            <label class="form-label">Custom Icon SVG (paste full <svg> markup)</label>
+            <textarea class="form-textarea" name="serviceIcon" placeholder='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">...' rows="4"></textarea>
+            <button type="submit" class="btn-gradient">Save Service</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
