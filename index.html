@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MALLEK M.RIYAD</title>
-  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="shortcut icon" type="image/svg+xml" href="images/lb1.svg">
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -78,10 +78,10 @@
         <div class="contact-cta glass" id="contactCta">
           <h2 class="cta-title" data-i18n="contactMe">Contact Me</h2>
           <p class="cta-desc" data-i18n="contactDesc">Interested in this project or have a similar idea? Let's discuss it.</p>
-          <form class="cta-form" id="contactForm">
-            <input type="text" class="form-input" data-i18n-placeholder="yourName" placeholder="Your Name" required />
-            <input type="email" class="form-input" data-i18n-placeholder="yourEmail" placeholder="Your Email" required />
-            <textarea class="form-textarea" data-i18n-placeholder="yourMessage" placeholder="Your Message" rows="4" required></textarea>
+          <form class="cta-form" id="contactForm" action="https://formspree.io/f/xvzlzezn" method="POST">
+            <input type="text" class="form-input" name="name" data-i18n-placeholder="yourName" placeholder="Your Name" required />
+            <input type="email" class="form-input" name="email" data-i18n-placeholder="yourEmail" placeholder="Your Email" required />
+            <textarea class="form-textarea" name="message" data-i18n-placeholder="yourMessage" placeholder="Your Message" rows="4" required></textarea>
             <button type="submit" class="btn-gradient" data-i18n="sendMessage">Send Message</button>
           </form>
         </div>

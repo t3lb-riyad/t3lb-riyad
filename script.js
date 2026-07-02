@@ -34,7 +34,7 @@ const LANG = {
     visitWebsite: 'Visit Website',
     viewProject: 'View Project',
     contactMe: 'Contact Me',
-    contactDesc: 'Interested in this project or have a similar idea? Let&#39;s discuss it.',
+    contactDesc: 'Interested in this project or have a similar idea? Lets discuss it.',
     yourName: 'Your Name',
     yourEmail: 'Your Email',
     yourMessage: 'Your Message',
@@ -436,9 +436,22 @@ function showProjectDetail(id) {
 if (dom.contactForm) {
   dom.contactForm.addEventListener('submit', (e) => {
     e.preventDefault();
-    const name = e.target.querySelector('input[type="text"]').value;
-    alert(t('contactAlert', { name: name }));
-    e.target.reset();
+    const form = e.target;
+    const data = new FormData(form);
+    fetch(form.action, {
+      method: 'POST',
+      body: data,
+      headers: { 'Accept': 'application/json' }
+    }).then(res => {
+      if (res.ok) {
+        alert(t('contactAlert', { name: form.querySelector('input[name="name"]').value }));
+        form.reset();
+      } else {
+        alert('Oops! There was a problem submitting your form.');
+      }
+    }).catch(() => {
+      alert('Oops! There was a problem submitting your form.');
+    });
   });
 }
 
